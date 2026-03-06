@@ -1,0 +1,13 @@
+# Python environment and junk
+venv/
+__pycache__/
+*.pyc
+
+# Your Data folder (do not commit raw CSVs!)
+data/
+
+# Environment variables
+.env
+
+# System files
+.DS_Store
